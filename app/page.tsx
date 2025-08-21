@@ -14,7 +14,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl">
           <div className="text-center">
             <Badge variant="secondary" className="mb-6 font-serif">
-              Professional Business Platform
+              Bexruz Website for Github
             </Badge>
             <h1 className="font-sans text-4xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl">
               Everything Your Business
